@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <a href="#info">О нас</a>
+            <a href="#servis">Перечень услуг</a>
+             <a href="#price">Прайс-лист</a>
+             <a href="#order">Оставить заявку</a>
+        </nav>
+    </header>
+
+<main>
+    <h1 id="info">О нас</h1><br>
+
+    <img src="foto/1.png">
+    <h3> Школа-студия Pixel Permanent оказывает услуги по перманентному макияжу в г.Ковров и г. Санкт-Петербург и обучает мастеров с 0 по направлению ПМ всех зон.</h3><br>
+
+<ul>Преимущества студии:
+
+<li> оказываем услуги только по перманентному макияжу</li>
+<li>используем высококачественные пигменты</li>
+<li>приятные цены</li>
+<li>студия комфорт-класса, с заботой о клиентах</li>
+<li> удобное расположение и парковка</li>
+</ul>
+</main>
+
+<main>
+    <h3 id="servis">Перечень услуг</h3>
+    <img src="foto/2.jpg" id="usluga">
+<ol>
+<li>Перманентный макияж / татуаж</li>
+<li>Коррекция/удаление перманентного макияжа / татуажа</li>
+<li>Обучение перманентному макияжу</li>
+</ol>
+</main>
+
+<main>
+    <h3>Перманентный макияж / татуаж</h3>
+    <h4>Брови</h4>
+    <img src="foto/3.jpg"><br>
+    <a href="https://vk.com/album-154934392_283356097">Фото других работ</a><br>
+    <a href="#order">Записаться</a>
+     <h4>Губы</h4>
+    <img src="foto/4.jpg"><br>
+     <a href="https://vk.com/album-154934392_283356098">Фото других работ</a><br>
+    <a href="#order">Записаться</a>
+     <h4>Стрелки</h4>
+    <img src="foto/5.jpg"><br>
+    <a href="https://vk.com/album-154934392_283356100">Фото других работ</a><br>
+    <a href="#order">Записаться</a>
+</main>
+
+<main>
+    <table>
+        <tr> <h3 id="price">Прайс-лист</h3>
+            <td>Услуга</td>
+            <td>Стоимость,руб.</td>
+        </tr>
+         <tr>
+            <td>Перманент губ</td>
+            <td>7000</td>
+        </tr> <tr>
+            <td>Перманент брови</td>
+            <td>12000</td>
+        </tr> <tr>
+            <td>Перманент стрелки</td>
+            <td>7000</td>
+        </tr> 
+        <tr>
+            <td>Удаление и коррекция бровей</td>
+            <td>2500 за зону</td>
+        </tr>
+    </table>
+</main>
+
+<main id="action">
+    <h3>АКЦИЯ</h3>
+<p>скидка 20% на вторую и третью зону</p>
+</main>
+
+<form action="#" method="POST">
+     <h3 id="order">Оставить заявку для записи к мастеру</h3><br>
+
+    <div class="form-group">
+<label for="text">Введите имя:</label><br>
+<input type="text" id="text" name="text" required><br>
+</div>
+
+<div class="form-group">
+    <label for="phone">Введите номер телефона</label><br>
+    <input type="phone" name="phone" id="phone" pattern="\+[0-9]{1,3}-[0-9]{3}-[0-9]{4}" required placeholder="+79000000000"><br>
+</div>
+
+ <div class="form-group">
+<label for="email">Введите ваш адрес электронной почты:</label><br>
+<input type="email" name="email" id="=email" required placeholder="example123@ya.ru"><br>
+</div>
+
+ <div class="form-group">
+<select><p>Выберите услугу:</p>
+    <option value="br">Перманент бровей</option>
+    <option value="=lips">Губы</option>
+    <option value="str">Стрелки</option>
+    <option value="delite">Удаление перманента и/или татуажа</option>
+    </select>
+</div>
+
+    <div class="form-group"> 
+        <label for="gender" name="gender" id="gender">Ваш пол:</label><br>
+    <input type="radio" name="gender" value="male">Мужской<br>
+    <input type="radio" name="gender" value="female">Женский<br>
+
+ <label for="city" name=" id="city">Ваш город:</label><br>
+    <input type="radio" name="city" value="piter">Санкт-Петербург<br>
+    <input type="radio" name="city" value="kovrov">Ковров<br>
+
+    <input type="checkbox" nume="subscribe" value="yes">Я согласен получать рассылку<br>
+   <input type="checkbox" nume="subscribe" value="yes">Я согласен внести предоплату 20% от стоимости услуги<br>
+
+    <textarea name="message" rows="3" cols="40" placeholder="Введите ваш комментарий"></textarea><br>
+   
+</div>
+ <button type="submit">Отправить</button>
+</form>
+
+    <footer>
+<h3>Контакты</h3>
+<ol><p>Свяжитесь с нами для получения дополнительной информации:</p>
+     <li>Телефон 8945454545</li>
+     <li>Почта dog@ya.ru</li>
+</ol>
+    </footer>
+
+</body>
+</html>
